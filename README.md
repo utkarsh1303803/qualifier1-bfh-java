@@ -112,15 +112,11 @@ The application will:
 
 ## JAR Download Link
 
-**Direct Download:** [qualifier-1-0.0.1.jar](https://github.com/YOUR_USERNAME/qualifier1-bfh-java/raw/main/target/qualifier-1-0.0.1.jar)
-
-*(Update with your actual GitHub username after pushing)*
+**Direct Download:** [qualifier-1-0.0.1.jar](https://github.com/utkarsh1303803/qualifier1-bfh-java/raw/main/target/qualifier-1-0.0.1.jar)
 
 ## GitHub Repository
 
-**Repository URL:** https://github.com/YOUR_USERNAME/qualifier1-bfh-java
-
-*(Update with your actual GitHub username)*
+**Repository URL:** https://github.com/utkarsh1303803/qualifier1-bfh-java
 
 ## Author
 
